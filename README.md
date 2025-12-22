@@ -1,12 +1,12 @@
 # Couleurs_TIM
 
-Projet autour du traitement et de l’analyse des couleurs (TIM).
+Projet autour du traitement et de l’analyse des couleurs (TIM). Ce projet s'intéresse à la segmentation d'images couleur par l'algorithme SLIC.
 
 ---
 
 ## Installation / Environnement Python
 
-Le fichier `Pipfile` suivant est **suffisant pour exécuter les notebooks** du projet.
+Le fichier `Pipfile` suivant est **suffisant pour exécuter les notebooks** du projet:
 
 ### Pipfile
 
@@ -31,8 +31,3 @@ scikit-image = "*"
 
 [requires]
 python_version = "3.12"
-
-## Dépôt GitLab
-
-Lien permanent vers le dépôt du projet :  
-https://gitlab.insa-rouen.fr/aarrigoni/couleurs_tim/-/tree/a629f01be376987400c26e221a08071f050eeafd/
