@@ -32,5 +32,7 @@ scikit-image = "*"
 [requires]
 python_version = "3.12"
 
-Lien permanent vers le dépôt du projet: 
+## Dépôt GitLab
+
+Lien permanent vers le dépôt du projet :  
 https://gitlab.insa-rouen.fr/aarrigoni/couleurs_tim/-/tree/a629f01be376987400c26e221a08071f050eeafd/
